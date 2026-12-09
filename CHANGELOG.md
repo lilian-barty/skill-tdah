@@ -1,5 +1,9 @@
 # Versions
 
+## 1.4.2, le 9 décembre 2026
+
+- Au démarrage, avec un `SEMAINE.md` : une ligne signale les blocs des jours passés restés sans coche et renvoie vers `/orga bilan`, sans détail ni jugement.
+
 ## 1.4.1, le 26 novembre 2026
 
 - Deux messages reformulés : "Revenez me dire quand c'est fait (ou si quelque chose bloque)" et, après un sprint inachevé, "Qu'est-ce qui vous a arrêté ?".

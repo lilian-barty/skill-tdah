@@ -63,9 +63,10 @@ Le démarrage est le moment le plus fragile, et chaque échange avant la premiè
    🎯 La dernière fois, la reprise prévue était : [action].
    On repart de là ?
    ```
-   **Sinon, si un `SEMAINE.md` existe** (planning fait avec le skill `/orga`) et prévoit des blocs non cochés pour aujourd'hui : proposer le premier, sans autre question.
+   **Sinon, si un `SEMAINE.md` existe** (planning fait avec le skill `/orga`) et prévoit des blocs non cochés pour aujourd'hui : proposer le premier, sans autre question. Des blocs des jours passés restent non cochés : une ligne de plus, sans détail ni jugement.
    ```
    🎯 Votre planning prévoit aujourd'hui : [bloc]. On y va ?
+   ([N] blocs des jours passés sans coche : `/orga bilan` quand vous voulez.)
    ```
 2. **Sinon, une seule question** :
    ```
